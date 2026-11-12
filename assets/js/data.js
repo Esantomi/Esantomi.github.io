@@ -217,7 +217,8 @@ window.CV = {
   },
 
   talks: [
-    { c: `지해인. (2026.11.28). <b>경화(敬和)의 『불설천지팔양신주경주(佛說天地八陽神呪經註)』에 나타난 주석 실천의 중층성 연구: 조너선 Z. 스미스의 장소성 범주를 중심으로 [A Study on the Multilayered Nature of Commentarial Practices in Kyŏnghwa’s (敬和) Pulsŏl ch’ŏnji p’alyang sinju kyŏng chu (佛說天地八陽神呪經註): Focusing on Jonathan Z. Smith’s Categories of Place]</b>. 2026 배재대학교 & 한국종교학회 공동학술대회: 종교와 문화, 그리고 평화; 배재대학교 아펜젤러기념관, 대전, 대한민국.` },
+    { c: `지해인. (2026.11.28). <b>경화(敬和)의 『불설천지팔양신주경주(佛說天地八陽神呪經註)』에 나타난 주석 실천의 중층성 연구: 조너선 Z. 스미스의 장소성 범주를 중심으로 [A Study on the Multilayered Nature of Commentarial Practices in Kyŏnghwa’s (敬和) Pulsŏl ch’ŏnji p’alyang sinju kyŏng chu (佛說天地八陽神呪經註): Focusing on Jonathan Z. Smith’s Categories of Place]</b>. 2026 배재대학교 & 한국종교학회 공동학술대회: 종교와 문화, 그리고 평화; 배재대학교 아펜젤러기념관, 대전, 대한민국.`,
+      l: [['program', GH + '2026 배재대학교 및 한국종교학회 추계공동학술대회 프로그램.pdf']] },
     { intl: true, c: `Ji, H., & Kim, B. (2026.10.23). <b>An Agentic Framework for Semi-Automated TEI XML Encoding of Multilingual Literary Texts</b>. From Text to Machine-Readable Knowledge: TEI/XML, LLMs, and Linked Data for Korean Literature and Heritage; Universität Wien, Wien, Republic of Austria.`,
       l: [['program', GH + 'Wien_AKS DH Workshop 23. October 2026.pdf']] },
     { intl: true, c: `Ji, H., & Kim, B. (2026.10.20). <b>An Agentic Framework for Semi-Automated TEI XML Encoding of Multilingual Literary Texts</b>. Knowledge Graphs of Literary Crossings: Modeling European-Korean Literary Translation History Using Linked Open Data, the Second workshop; Trier University, Trier, Germany.`,
