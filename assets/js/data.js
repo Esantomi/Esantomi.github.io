@@ -262,6 +262,9 @@ window.CV = {
   ],
 
   teaching: [
+    { t: { ko: '생성형 AI와 딥러닝으로 읽는 중국 문학 텍스트', en: 'Reading Chinese Literary Texts with Generative AI and Deep Learning' }, r: { ko: '강연자', en: 'Lecturer' },
+      s: { ko: '한양대학교 중어중문학과 디지털인문학 교실', en: 'Digital Humanities Class, Department of Chinese Language and Literature, Hanyang University' }, p: 'Dec. 28, 2026',
+      l: [['program', GH + '2026_한양대_DH학교.png']] },
     { code: 'COLA173-16', t: { ko: '디지털인문학응용', en: 'Applied Digital Humanities' }, r: { ko: '강사', en: 'Instructor' },
       s: { ko: '고려대학교', en: 'Korea University' }, p: 'Sept. – Dec. 2026' },
     { code: 'LE1173', t: { ko: '빅데이터와분석', en: 'Big Data and Analysis' }, r: { ko: '강사', en: 'Instructor' },
