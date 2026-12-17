@@ -295,6 +295,12 @@ window.CV = {
     { t: { ko: '성적우수 장학금', en: 'Honor Scholarship' }, s: { ko: '한국방송통신대학교', en: 'Korea National Open University' }, p: 'Spring 2022' },
   ],
 
+  activities: [
+    { t: { ko: '위키백과: 언어다양성 에디터톤', en: 'Wikipedia Linguistic Diversity Edit-a-thon' },
+      s: { ko: '참가자 · 컬쳐랩라운지, 서울', en: 'Participant · Culture Lab Lounge, Seoul' }, p: 'Jun. 22, 2019',
+      l: [['link', 'https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:%EC%96%B8%EC%96%B4%EB%8B%A4%EC%96%91%EC%84%B1_%EC%97%90%EB%94%94%ED%84%B0%ED%86%A4', 'Wikipedia']] },
+  ],
+
   memberships: [
     { t: { ko: '한국종교학회', en: 'Korean Association for Religious Studies' }, s: { ko: '일반회원', en: 'Member' }, p: 'Oct. 2025 – Present' },
     { t: { ko: '한국실담범자협회(韓國悉曇梵字協會)', en: 'Korean Siddhaṃ Association (韓國悉曇梵字協會)' }, s: { ko: '회원', en: 'Member' }, p: 'Jun. 2025 – Present' },
